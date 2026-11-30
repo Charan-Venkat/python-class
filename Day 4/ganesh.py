@@ -1,10 +1,17 @@
-a=10
-b= float(a)
+a=9.3
+b=int(a)
 print(b)
-a=1
-b= bool(a)
+a=8.8
+b=bool(a)
 print(b)
-a=25
+a=3.3
 b=str(a)
 print(b)
 print(type(b))
+a=3+4j
+b=str(a)
+print(b)
+print(type(b))
+a=5+2j
+b=bool(a)
+print(b)
