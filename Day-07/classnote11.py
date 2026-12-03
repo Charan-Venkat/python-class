@@ -1,0 +1,21 @@
+# print('''11. Cost of Eggs (Multiplication)
+# One egg costs ₹7. Calculate the cost for the given number of eggs.
+# Test Case 1
+# Input:
+# 12
+
+# Output:
+# Total cost = 84
+# Test Case 2
+# Input:
+# 30
+
+# Output:
+# Total cost = 210  ''')
+# print()
+
+
+taken_eggs = int(input("Enter how much eggs "))
+one_egg =  7 
+cost= one_egg * taken_eggs 
+print(cost)
