@@ -4,3 +4,4 @@ if wallet>=price:
   print('Biryani' )
 else: 
   print('Tiffin')
+biryani

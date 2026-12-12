@@ -5,9 +5,13 @@
 # Output: Withdrawal successful
 # Test Case 2
 # Input: Balance: 1500, Withdrawal: 2000
-# Output: Insufficient balance
+# Output: Insufficient balanc
 
+balance = 5000
+amount = int(input("Enter your amount:"))
 
-Atm = int(input("Enter your amount"))
-
-if 
+if amount <= balance:
+    print("withdral sucessfull")
+    
+else:
+    print("Insufficient balance")

@@ -7,3 +7,4 @@ elif marks>=50:
   print('C' )
 else: 
  print('Fail')
+B
